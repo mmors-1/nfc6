@@ -1,0 +1,6 @@
+task hello {
+    doLast {
+        println "Project dir: " + project.projectDir
+        println "Root project dir: " + rootProject.projectDir
+    }
+}

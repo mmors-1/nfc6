@@ -13,9 +13,9 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import com.apiking.allclass.zkusbManager.DBManager;
-import com.apiking.allclass.zkusbManager.ZKUSBManager;
-import com.apiking.allclass.zkusbManager.ZKUSBManagerListener;
+//import com.apiking.allclass.zkusbManager.DBManager;
+//import com.apiking.allclass.zkusbManager.ZKUSBManager;
+//import com.apiking.allclass.zkusbManager.ZKUSBManagerListener;
 import com.zkteco.android.biometric.FingerprintExceptionListener;
 import com.zkteco.android.biometric.core.device.ParameterHelper;
 import com.zkteco.android.biometric.core.device.TransportType;
@@ -45,7 +45,7 @@ public class AllClassesJava {
     private static final int LIVE10R_PID =   0x0124;
     private static final String TAG = "MainActivity";
     private final int REQUEST_PERMISSION_CODE = 9;
-    private ZKUSBManager zkusbManager = null;
+    //private ZKUSBManager zkusbManager = null;
     private FingerprintSensor fingerprintSensor = null;
     private int usb_vid = ZKTECO_VID;
     private int usb_pid = 0;
@@ -57,17 +57,18 @@ public class AllClassesJava {
     private int enroll_index = 0;
     private byte[][] regtemparray = new byte[3][2048];  //register template buffer array
     private boolean bRegister = false;
-    private DBManager dbManager;
+    //private DBManager dbManager;
     private String dbFileName;
-    private ZKUSBManagerListener zkusbManagerListener;
+    //private ZKUSBManagerListener zkusbManagerListener;
     private Context context;
     private Handler mainHandler;
 
     public AllClassesJava(Context context) {
         this.context = context;
         this.mainHandler = new Handler(Looper.getMainLooper());
-        dbManager = new DBManager();
+        //dbManager = new DBManager();
         dbFileName = context.getFilesDir().getAbsolutePath() + "/zkfinger10.db";
+        /*
         zkusbManagerListener = new ZKUSBManagerListener() {
             @Override
             public void onCheckPermission(int result) {
@@ -88,7 +89,73 @@ public class AllClassesJava {
             }
         };
         zkusbManager = new ZKUSBManager(context, zkusbManagerListener);
+        */
     }
+
+    // Getter para acceder al contexto (opcional)
+    public Context getContext() {
+        return context;
+    }
+
+    // Setter para modificar el contexto (opcional)
+    public void setContext(Context context) {
+        this.context = context;
+    }
+
+
+    public void processMessage(String action, JSONObject payload) {
+        switch (action) {
+            case "registrar":
+                try {
+                    String idRegister = payload.getString("idRegister");
+//                    byte[] idRegisterBytes = idRegister.getBytes(StandardCharsets.UTF_8); // Convertir a byte[]
+                    //registerDedo(idRegister); // Llamar al método con el byte[]
+//                    registerDedo(idRegister);
+                } catch (Exception e)  {
+                    e.printStackTrace();
+                }
+                break;
+
+            case "identificar":
+                try {
+                    //identificarDedo();
+                } catch (Exception e) {
+                    e.printStackTrace();
+                }
+                break;
+            case "limpiar":
+                try {
+                    //cleanFinger();
+                } catch (Exception e) {
+                    e.printStackTrace();
+                }
+                break;
+
+            default:
+                // Manejo de acciones desconocidas, si es necesario
+                break;
+        }
+    }
+
+    private void ftouch(String texto){
+        try {
+            mainHandler.post(new Runnable() {
+                @Override
+                public void run() {
+                    showToast(context,texto);
+                }
+            });
+        }catch (Exception e){
+            Log.e(TAG,"ERROR:" + e);
+        }
+    }
+
+    public static void showToast(Context context, String message) {
+        Toast.makeText(context, message, Toast.LENGTH_SHORT).show();
+    }
+
+    /*
+    // sleeping function waiting for zkusbManager
 
     private void afterGetUsbPermission()
     {
@@ -211,51 +278,6 @@ public class AllClassesJava {
         }
     };
 
-    // Getter para acceder al contexto (opcional)
-    public Context getContext() {
-        return context;
-    }
-
-    // Setter para modificar el contexto (opcional)
-    public void setContext(Context context) {
-        this.context = context;
-    }
-
-
-    public void processMessage(String action, JSONObject payload) {
-        switch (action) {
-            case "registrar":
-                try {
-                    String idRegister = payload.getString("idRegister");
-//                    byte[] idRegisterBytes = idRegister.getBytes(StandardCharsets.UTF_8); // Convertir a byte[]
-                    registerDedo(idRegister); // Llamar al método con el byte[]
-//                    registerDedo(idRegister);
-                } catch (Exception e)  {
-                    e.printStackTrace();
-                }
-                break;
-
-            case "identificar":
-                try {
-                    identificarDedo();
-                } catch (Exception e) {
-                    e.printStackTrace();
-                }
-                break;
-            case "limpiar":
-                try {
-                    cleanFinger();
-                } catch (Exception e) {
-                    e.printStackTrace();
-                }
-                break;
-
-            default:
-                // Manejo de acciones desconocidas, si es necesario
-                break;
-        }
-    }
-
     public void cleanFinger(){
         if (!startDedo()) return;
         if (bStarted) {
@@ -359,20 +381,6 @@ public class AllClassesJava {
         }
     }
 
-    private void ftouch(String texto){
-        try {
-            mainHandler.post(new Runnable() {
-                @Override
-                public void run() {
-                    showToast(context,texto);
-                }
-            });
-        }catch (Exception e){
-            Log.e(TAG,"ERROR:" + e);
-        }
-    }
-
-
     private void registerDedo(String idRegister){
         if (!startDedo()) return;
 
@@ -421,9 +429,6 @@ public class AllClassesJava {
 
     }
 
-
-
-
     private void tryGetUSBPermission() {
         zkusbManager.initUSBPermission(usb_vid, usb_pid);
     }
@@ -442,10 +447,6 @@ public class AllClassesJava {
         return false;
     }
 
-    public static void showToast(Context context, String message) {
-        Toast.makeText(context, message, Toast.LENGTH_SHORT).show();
-    }
-
     private void closeDevice()
     {
         if (bStarted)
@@ -459,5 +460,5 @@ public class AllClassesJava {
             bStarted = false;
         }
     }
-
+    */
 }
