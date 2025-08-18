@@ -1,0 +1,61 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              xmlns:tools="http://schemas.android.com/tools"
+              android:layout_width="match_parent"
+              android:layout_height="fill_parent"
+              android:background="#FFFFFF"
+              android:orientation="horizontal" >
+
+    <include layout="@layout/left_scroll" />
+
+    <include layout="@layout/left_preview" />
+
+    <LinearLayout
+        android:layout_width="0dip"
+        android:layout_height="fill_parent"
+        android:layout_weight="3"
+        android:orientation="vertical" >
+
+        <Button
+            style="@style/leftbut"
+            android:id="@+id/frontScan"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:onClick="frontScan"
+            android:visibility="gone"
+            android:text="@string/scan_front_scan" />
+
+        <Button
+            style="@style/leftbut"
+            android:id="@+id/backScan"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:onClick="backScan"
+            android:text="@string/scan_back_scan" />
+
+        <Button
+            style="@style/leftbut"
+            android:id="@+id/TopScan"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:onClick="topScan"
+            android:visibility="gone"
+            android:text="@string/scan_top_scan" />
+
+        <Button
+            android:id="@+id/start_decode"
+            style="@style/leftbut"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:onClick="startDecode"
+            android:text="@string/start_decode" />
+
+        <Button
+            style="@style/leftbut"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:onClick="stopScan"
+            android:text="@string/scan_stop" />
+
+    </LinearLayout>
+
+</LinearLayout>

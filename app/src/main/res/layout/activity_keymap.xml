@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <ScrollView
+        android:id="@+id/keyMapsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/ll_km"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/delete_key"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Delete All Key"/>
+
+            <Button
+                android:id="@+id/check_key"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Check Key"/>
+
+            <include
+                android:id="@+id/keyMapDSP"
+                layout="@layout/keymap" />
+
+            <include
+                android:id="@+id/keyMapDSD"
+                layout="@layout/keymap" />
+
+            <include
+                android:id="@+id/keyMap3DP"
+                layout="@layout/keymap" />
+
+            <include
+                android:id="@+id/keyMap3DD"
+                layout="@layout/keymap" />
+
+            <include
+                android:id="@+id/keyMapDKP"
+                layout="@layout/keymap" />
+
+            <include
+                android:id="@+id/keyMapDKD"
+                layout="@layout/keymap" />
+
+            <include
+                android:id="@+id/keyMapDIP"
+                layout="@layout/keymap" />
+
+            <include
+                android:id="@+id/keyMapAKD"
+                layout="@layout/keymap" />
+
+            <include
+                android:id="@+id/keyMapAIP"
+                layout="@layout/keymap" />
+        </LinearLayout>
+    </ScrollView>
+</layout>

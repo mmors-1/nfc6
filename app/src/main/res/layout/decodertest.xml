@@ -1,0 +1,39 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              xmlns:tools="http://schemas.android.com/tools"
+              android:layout_width="match_parent"
+              android:layout_height="fill_parent"
+              android:background="#FFFFFF"
+              android:orientation="horizontal" >
+
+    <include layout="@layout/left_scroll" />
+
+    <LinearLayout
+        android:layout_width="0dip"
+        android:layout_height="fill_parent"
+        android:layout_weight="3"
+        android:orientation="vertical" >
+
+        <Button
+            style="@style/leftbut"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:onClick="init"
+            android:text="@string/decoder_init" />
+
+        <Button
+            style="@style/leftbut"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:onClick="decoder"
+            android:text="@string/main_decoder" />
+
+        <Button
+            style="@style/leftbut"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:onClick="exit"
+            android:text="@string/main_decoder_close" />
+
+    </LinearLayout>
+
+</LinearLayout>

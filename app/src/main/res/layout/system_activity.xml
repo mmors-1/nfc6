@@ -1,0 +1,449 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF"
+    tools:context=".SystemActivity" >
+
+    <include layout="@layout/left_scroll" />
+
+    <LinearLayout
+        android:id="@+id/main_linearlayout"
+        android:layout_width="0dip"
+        android:layout_height="fill_parent"
+        android:layout_weight="3"
+        android:orientation="vertical" >
+
+        <ScrollView
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent" >
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:orientation="vertical" >
+
+                <Button
+                    android:id="@+id/swipeBut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getTerminalSn"
+                    android:text="@string/terminal_sn_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                    <!--<Button
+                    android:id="@+id/cancelBut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="installAppBack"
+                    android:text="@string/silent_instal_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:id="@+id/uninstallAppId"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="uninstallApp"
+                    android:text="@string/uninstal_str"
+                    android:textSize="@dimen/text_size_13sp" />-->
+
+                <Button
+                    android:id="@+id/standbybut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getKSN"
+                    android:text="@string/ksn_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:id="@+id/btn_driver_version"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getDriverVersion"
+                    android:text="@string/driver_version_str"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getCurrentSdkVersion"
+                    android:text="@string/current_sdk_version_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getCurrentDemoVersion"
+                    android:text="@string/system_get_demo_version"
+                    android:textSize="@dimen/text_size_13sp" />
+
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="updateDriver"
+                    android:text="@string/update_terminal_driver_str"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getIMSI"
+                    android:text="@string/imsi_no_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getModel"
+                    android:text="@string/terminal_mode_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getICCID"
+                    android:text="@string/iccid_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getIMEI"
+                    android:text="@string/imei_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getHardwareInfo"
+                    android:text="@string/hardware_version_str"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getSecurityDriverInfo"
+                    android:text="@string/safety_firmware_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getManufactureName"
+                    android:text="@string/manufacturer_name_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getAndroidOsVersion"
+                    android:text="@string/sys_info_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getAndroidRomVersion"
+                    android:text="@string/sys_version_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getKernelVersionInfo"
+                    android:text="@string/kernel_info_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="reboot"
+                    android:text="@string/reboot_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="updateFirmware"
+                    android:text="@string/update_firmware_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getUpdateFirmwareState"
+                    android:text="@string/query_update_state_str"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="setAPN"
+                    android:text="@string/set_apn_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getAPNList"
+                    android:text="@string/get_apn_list_str"
+                    android:textSize="@dimen/text_size_13sp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="selectAPN"
+                    android:text="@string/select_apn_str"
+                    android:textSize="@dimen/text_size_13sp" />
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="deleteAPN"
+                    android:text="@string/delete_apn_str"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="isShowNvBar"
+                    android:text="@string/show_nvbar"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="noShowNvBar"
+                    android:text="@string/no_show_nvbar"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="enableWifi"
+                    android:text="@string/enable_wifi"
+                    android:textSize="13dp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="disableWifi"
+                    android:text="@string/disable_wifi"
+                    android:textSize="13dp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="enableWifiPassWord"
+                    android:text="@string/enable_wifi_pass_word"
+                    android:textSize="13dp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="disableWifiPassWord"
+                    android:text="@string/disable_wifi_pass_word"
+                    android:textSize="13dp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="homeButton"
+                    android:text="@string/enable_disable_home_button"
+                    android:textSize="13dp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="recentButton"
+                    android:text="@string/enable_disable_recent_button"
+                    android:textSize="13dp" />
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="setBootLogo"
+                    android:text="@string/set_boot_logo"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="setBootAnimation"
+                    android:text="@string/set_boot_animation"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="enableMobileDataAlwaysOn"
+                    android:text="@string/enable_mobile_data_on_title"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="disableMobileDataAlwaysOn"
+                    android:text="@string/disable_mobile_data_on_title"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="enableBluetooth"
+                    android:text="@string/enable_bluetooth_title"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="disableBluetooth"
+                    android:text="@string/disable_bluetooth_title"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="enableGalleryPrint"
+                    android:text="@string/enable_gallery_print_title"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="disableGalleryPrint"
+                    android:text="@string/disable_gallery_print_title"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="enableF1KeyListener"
+                    android:text="@string/enable_F1_button_title"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+<!--                <Button-->
+<!--                    android:layout_width="fill_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:onClick="disableF1KeyListener"-->
+<!--                    android:text="disable F1 button listener"-->
+<!--                    android:textSize="@dimen/text_size_13sp"/>-->
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getLongitudeLatitude"
+                    android:text="Enable Location Listener"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="disableGetLongitudeLatitude"
+                    android:text="Disable Location Latitude"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getCPUUsage"
+                    android:text="@string/get_cpu_usage"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+<!--                <Button-->
+<!--                    android:layout_width="fill_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:onClick="getPCIVersion"-->
+<!--                    android:text="@string/get_pci_version"-->
+<!--                    android:textSize="@dimen/text_size_13sp"/>-->
+
+<!--                <Button-->
+<!--                    android:layout_width="fill_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:onClick="getIFMVersion"-->
+<!--                    android:text="@string/get_ifm_version"-->
+<!--                    android:textSize="@dimen/text_size_13sp"/>-->
+
+<!--                <Button-->
+<!--                    android:layout_width="fill_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:onClick="getPCDVersion"-->
+<!--                    android:text="@string/get_pcd_version"-->
+<!--                    android:textSize="@dimen/text_size_13sp"/>-->
+
+<!--                <Button-->
+<!--                    android:layout_width="fill_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:onClick="getEmvLibVersion"-->
+<!--                    android:text="@string/get_emv_lib_version"-->
+<!--                    android:textSize="@dimen/text_size_13sp"/>-->
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getTransitionAnimationScale"
+                    android:text="@string/get_transition_animation_scale"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="setTransitionAnimationScale"
+                    android:text="@string/set_transition_animation_scale"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getRandomizedWifiMacAddress"
+                    android:text="@string/get_wifi_macAddress"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+<!--                <Button-->
+<!--                    android:layout_width="fill_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:onClick="roamingEnabled"-->
+<!--                    android:text="@string/roaming_switch"-->
+<!--                    android:textSize="@dimen/text_size_13sp"/>-->
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getCoinBatteryVoltage"
+                    android:text="@string/get_coin_battery_voltage"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="setSystemWakeupSrc"
+                    android:text="@string/set_system_wakeup_src"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="showNotification"
+                    android:text="@string/show_notification"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="switchSimCard"
+                    android:text="@string/switch_sim_card"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+                <Button
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="installCACertificate"
+                    android:text="@string/install_ca_cerficate_title"
+                    android:textSize="@dimen/text_size_13sp"/>
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+</LinearLayout>

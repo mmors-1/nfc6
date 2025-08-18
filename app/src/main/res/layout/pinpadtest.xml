@@ -1,0 +1,551 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="fill_parent"
+    android:background="#FFFFFF"
+    android:orientation="horizontal">
+
+    <include layout="@layout/left_scroll" />
+
+
+    <LinearLayout
+        android:id="@+id/main_linearlayout"
+        android:layout_width="0dip"
+        android:layout_height="fill_parent"
+        android:layout_weight="4"
+        android:orientation="vertical">
+
+
+        <TextView
+            android:background="@color/black"
+            android:layout_width="match_parent"
+            android:text="Blind Mode"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content">
+
+        </TextView>
+
+        <LinearLayout
+            android:layout_gravity="left|top"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Switch
+                android:id="@+id/sw_blind_mode"
+                android:layout_width="wrap_content"
+                android:layout_height="5dp"
+                android:thumb="@drawable/thumb"
+                android:track="@drawable/track"
+                android:checked="false"
+                android:textSize="14sp"/>
+
+        </LinearLayout>
+
+        <ScrollView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+
+                <!-- 密码键盘类型 -->
+
+                <LinearLayout
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="left|top"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="10dip"
+                        android:gravity="left|center"
+                        android:text="@string/please_select_password_keyboard_type" />
+
+                    <RadioGroup
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="left|center"
+                        android:orientation="vertical">
+
+                        <RadioButton
+                            android:id="@+id/pinpad_type0"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true"
+                            android:onClick="setPinType0"
+                            android:text="@string/built_in" />
+
+                        <RadioButton
+                            android:id="@+id/pinpad_type1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:enabled="false"
+                            android:onClick="setPinType1"
+                            android:text="@string/external" />
+                    </RadioGroup>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="10dip"
+                        android:gravity="left|center"
+                        android:text="@string/password_keyboard_mode_setting" />
+
+                    <RadioGroup
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="left|center"
+                        android:orientation="vertical">
+
+                        <RadioButton
+                            android:id="@+id/pinpad_mode0"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:onClick="setPinPadMode0"
+                            android:text="@string/order" />
+
+                        <RadioButton
+                            android:id="@+id/pinpad_mode1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true"
+                            android:onClick="setPinPadMode1"
+                            android:text="@string/out_of_order" />
+                    </RadioGroup>
+                </LinearLayout>
+
+                <!-- PIN输入按钮 -->
+
+                <LinearLayout
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:baselineAligned="false"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="3dp"
+                            android:layout_marginRight="3dp"
+                            android:background="@color/black"
+                            android:text="DUKPT"
+                            android:textColor="@color/white">
+
+                        </TextView>
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="1dp"
+                            android:gravity="center"
+                            android:onClick="loadDukptIPEK"
+                            android:text="@string/pinpad_dukpt_des_ipek_inject"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="loadDukptDesBDK"
+                            android:text="@string/pinpad_dukpt_des_bdk_inject"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="loadDukptAesBDK"
+                            android:text="@string/pinpad_dukpt_aes_bdk_inject"
+                            android:textSize="@dimen/text_size_13sp"/>
+
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="dukptDESAddKsn"
+                            android:text="@string/pinpad_dukpt_des_increase_ksn"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="dukptAESAddKsn"
+                            android:text="@string/pinpad_dukpt_aes_increase_ksn"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="dukptDESInputPin"
+                            android:text="@string/pinpad_dukpt_des_get_pin"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="dukptAESInputPin"
+                            android:text="@string/pinpad_dukpt_aes_get_pin"
+                            android:textSize="@dimen/text_size_13sp" />
+
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="dukptDESGetMac"
+                            android:text="@string/pinpad_dukpt_des_get_mac"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="dukptAESGetMac"
+                            android:text="@string/pinpad_dukpt_aes_get_mac"
+                            android:textSize="@dimen/text_size_13sp" />
+
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="dukptGetDataEncrypt"
+                            android:text="@string/pinpad_dukpt_data_encrypt"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="dukptDESGetMacByMaxData"
+                            android:text="@string/pinpad_dukpt_des_by_max_data"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="3dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="3dp"
+                            android:background="@color/black"
+                            android:text="master-slave"
+                            android:textColor="@color/white"/>
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="injectMain"
+                            android:text="@string/inject_the_master_key_plain_text"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="injectPIK"
+                            android:text="@string/inject_PIK"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="injectTDK"
+                            android:text="@string/inject_TDK"
+                            android:textSize="@dimen/text_size_13sp" />
+
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="injectMAK"
+                            android:text="@string/inject_the_master_key_encrypted_MAK"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="enterOnlinePIN"
+                            android:text="@string/read_the_online_PIN"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="enterOfflinePIN"
+                            android:text="@string/read_offline_PIN"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="showTop"
+                            android:text="@string/show_top_title"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:id="@+id/custom_pin"
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="inputPin"
+                            android:text="@string/customize_PIN"
+                            android:textSize="@dimen/text_size_13sp" />
+
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="encryptByTdk"
+                            android:text="@string/TDK_data_encryption"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="decryptByTdk"
+                            android:text="@string/TDK_data_decryption"
+                            android:textSize="@dimen/text_size_13sp" />
+
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="macMaxDataByMak"
+                            android:text="@string/pinpad_mac_max_data_by_mak"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:background="@color/black"
+                            android:text="TEK Encrypty"
+                            android:textColor="@color/white"/>
+
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="injectTEK"
+                            android:text="@string/inject_TEK"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="injectEntryMain"
+                            android:text="@string/inject_the_TEK_encrypted_master_key"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="injectTWKMAK"
+                            android:text="@string/inject_TEK_encrypted_MAK"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="injectTWKPIK"
+                            android:text="@string/inject_TEK_encrypted_PIN"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="injectTWKTDK"
+                            android:text="@string/inject_TEK_encrypted_TDK"
+                            android:textSize="@dimen/text_size_13sp" />
+
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="getMac"
+                            android:text="@string/MAC_calculation"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="3dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="3dp"
+                            android:background="@color/black"
+                            android:text="Fixed the secret key"
+                            android:textColor="@color/white"/>
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="injectFixPEK"
+                            android:text="inject Fix PEK"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="injectFixMAK"
+                            android:text="inject Fix MAK"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="injectFixTDK"
+                            android:text="inject Fix TDK"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="macMaxDataByFixMak"
+                            android:text="@string/pinpad_mac_max_data_by_fix_mak"
+                            android:textSize="@dimen/text_size_13sp" />
+
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="3dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginRight="3dp"
+                            android:background="@color/black"
+                            android:text="Other operating"
+                            android:textColor="@color/white"/>
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="getRandom"
+                            android:text="@string/get_random_number"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="cancelInputPin"
+                            android:text="@string/cancel_PIN_input"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="deletePedKey"
+                            android:text="@string/delete_ped_key"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="writeStoredRecord"
+                            android:text="@string/write_stored_record"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="readStoredRecord"
+                            android:text="@string/read_stored_record"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="loadKBPKKey"
+                            android:text="@string/load_KBPK_key"
+                            android:textSize="@dimen/text_size_13sp" />
+
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="loadKeyByTr31Mode"
+                            android:text="@string/load_key_by_Tr31_mode"
+                            android:textSize="@dimen/text_size_13sp" />
+                        <Button
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:onClick="Tr31ModeTest"
+                            android:text="@string/Tr31_mode_test"
+                            android:textSize="@dimen/text_size_13sp" />
+
+<!--                        <TextView-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:layout_marginLeft="3dp"-->
+<!--                            android:layout_marginTop="10dp"-->
+<!--                            android:layout_marginRight="3dp"-->
+<!--                            android:background="@color/black"-->
+<!--                            android:text="SM4 Test"-->
+<!--                            android:textColor="@color/white" />-->
+
+<!--                        <Button-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:text="injectMasterKey"-->
+<!--                            android:onClick="masterSm4Click"-->
+<!--                            />-->
+
+<!--                        <Button-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:text="inject_TDK"-->
+<!--                            android:onClick="tdkSm4Click"-->
+<!--                            />-->
+
+<!--                        <Button-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:text="encryptText"-->
+<!--                            android:onClick="encryptSm4Click"-->
+<!--                            />-->
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+</LinearLayout>

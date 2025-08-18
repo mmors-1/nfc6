@@ -1,0 +1,38 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#FFFFFF"
+    android:orientation="horizontal"
+     >
+
+    <include layout="@layout/left_scroll" />
+
+    <LinearLayout
+        android:id="@+id/main_linearlayout"
+        android:layout_width="0dip"
+        android:layout_height="fill_parent"
+        android:layout_weight="3"
+        android:orientation="vertical" >
+
+        <!-- 获取刷卡明文数据-->
+
+        <Button
+            android:id="@+id/swipeBut"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:onClick="getTrackData"
+            android:text="@string/track_data_str"
+            android:textSize="@dimen/text_size_13sp"/>
+
+
+        <Button
+            android:id="@+id/standbybut"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:onClick="cancelSwipe"
+            android:text="@string/cancel_swipe_str"
+            android:textSize="@dimen/text_size_13sp" />
+    </LinearLayout>
+
+</LinearLayout>

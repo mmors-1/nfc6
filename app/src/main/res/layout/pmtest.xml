@@ -1,0 +1,88 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="fill_parent"
+    android:background="#FFFFFF"
+    android:orientation="horizontal">
+
+    <include layout="@layout/left_scroll"/>
+
+    <LinearLayout
+        android:id="@+id/main_linearlayout"
+        android:layout_width="0dip"
+        android:layout_height="fill_parent"
+        android:layout_weight="3"
+        android:orientation="vertical">
+
+        <ScrollView
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="installAppSilently"
+                    android:text="@string/silent_instal_str"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="uninstallAppSilently"
+                    android:text="@string/uninstal_str"/>
+
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="smartPatchUpdate"
+                    android:text="Smart Patch Update"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="enableIpWhitelist"
+                    android:text="@string/enableIpWhitelist"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="disableIpWhitelist"
+                    android:text="@string/disableIpWhitelist"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="addIpToIpWhitelist"
+                    android:text="@string/addIpToIpWhitelist"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="deleteIpFromIpWhitelist"
+                    android:text="@string/deleteIpFromIpWhitelist"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="getIpWhitelist"
+                    android:text="@string/getIpWhitelist"/>
+
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+</LinearLayout>

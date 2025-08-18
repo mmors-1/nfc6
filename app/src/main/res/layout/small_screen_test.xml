@@ -1,0 +1,125 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              xmlns:tools="http://schemas.android.com/tools"
+              android:layout_width="match_parent"
+              android:layout_height="fill_parent"
+              android:background="#FFFFFF"
+              android:orientation="horizontal" >
+
+    <include layout="@layout/left_scroll" />
+
+
+    <LinearLayout
+        android:layout_width="0dip"
+        android:layout_height="fill_parent"
+        android:layout_weight="3"
+        android:orientation="vertical" >
+
+        <ScrollView
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent" >
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:orientation="vertical" >
+
+        <Button
+            style="@style/leftbut"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:onClick="wakeSmallScreen"
+            android:text="@string/wake_small_screen" />
+
+            <Button
+                style="@style/leftbut"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:onClick="sleepSmallScreen"
+                android:text="@string/sleep_small_screen" />
+
+
+            <Button
+                style="@style/leftbut"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:onClick="setSmallScreenBrightness"
+                android:text="@string/set_small_screen_brightness" />
+
+            <Button
+                style="@style/leftbut"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:onClick="getSmallScreenBrightness"
+                android:text="@string/get_small_screen_brightness" />
+
+            <Button
+                style="@style/leftbut"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:onClick="getSmallScreenSize"
+                android:text="@string/get_small_screen_size" />
+
+            <Button
+                style="@style/leftbut"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:onClick="stopAppControl"
+                android:text="@string/stop_app_control" />
+
+            <Button
+                style="@style/leftbut"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:onClick="displayText"
+                android:text="@string/display_text" />
+
+            <Button
+                style="@style/leftbut"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:onClick="displayBitmapData"
+                android:text="@string/display_bitmap_data" />
+
+            <Button
+                style="@style/leftbut"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:onClick="SmallScreenImage"
+                android:text="@string/small_screen_image" />
+
+            <Button
+                style="@style/leftbut"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:onClick="SmallScreenBanner"
+                android:text="@string/small_screen_banner" />
+
+            <Button
+                style="@style/leftbut"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:onClick="displayClock"
+                android:text="@string/display_clock" />
+
+            <Button
+                style="@style/leftbut"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:onClick="displayGray"
+                android:text="@string/small_screen_display_gray" />
+
+
+            <Button
+                style="@style/leftbut"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:onClick="disGalleryImage"
+                android:text="@string/show_gallery_image" />
+
+
+        </LinearLayout>
+        </ScrollView>
+
+    </LinearLayout>
+
+</LinearLayout>

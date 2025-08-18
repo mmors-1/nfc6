@@ -1,0 +1,1261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+        <variable
+            name="key"
+            type="com.example.test.KeyMapVM" />
+    </data>
+
+    <LinearLayout
+        android:id="@+id/keymapContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingTop="5dp"
+        android:visibility="@{key.visibility}">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/cell_shape_header"
+            android:padding="5dp"
+            android:text="@{key.title}"
+            android:textAlignment="center"
+            android:textAppearance="@style/cell_text_header" />
+
+        <TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TableRow>
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text=""
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="0"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="1"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="2"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="3"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="4"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="5"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="6"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="7"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="8"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="9"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="0"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[0]}"
+                    android:tag="@{key.tag[0]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[1]}"
+                    android:tag="@{key.tag[1]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[2]}"
+                    android:tag="@{key.tag[2]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[3]}"
+                    android:tag="@{key.tag[3]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[4]}"
+                    android:tag="@{key.tag[4]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[5]}"
+                    android:tag="@{key.tag[5]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[6]}"
+                    android:tag="@{key.tag[6]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[7]}"
+                    android:tag="@{key.tag[7]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[8]}"
+                    android:tag="@{key.tag[8]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[9]}"
+                    android:tag="@{key.tag[9]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="1"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[10]}"
+                    android:tag="@{key.tag[10]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[11]}"
+                    android:tag="@{key.tag[11]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[12]}"
+                    android:tag="@{key.tag[12]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[13]}"
+                    android:tag="@{key.tag[13]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[14]}"
+                    android:tag="@{key.tag[14]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[15]}"
+                    android:tag="@{key.tag[15]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[16]}"
+                    android:tag="@{key.tag[16]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[17]}"
+                    android:tag="@{key.tag[17]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[18]}"
+                    android:tag="@{key.tag[18]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[19]}"
+                    android:tag="@{key.tag[19]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="2"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[20]}"
+                    android:tag="@{key.tag[20]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[21]}"
+                    android:tag="@{key.tag[21]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[22]}"
+                    android:tag="@{key.tag[22]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[23]}"
+                    android:tag="@{key.tag[23]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[24]}"
+                    android:tag="@{key.tag[24]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[25]}"
+                    android:tag="@{key.tag[25]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[26]}"
+                    android:tag="@{key.tag[26]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[27]}"
+                    android:tag="@{key.tag[27]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[28]}"
+                    android:tag="@{key.tag[28]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[29]}"
+                    android:tag="@{key.tag[29]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="3"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[30]}"
+                    android:tag="@{key.tag[30]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[31]}"
+                    android:tag="@{key.tag[31]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[32]}"
+                    android:tag="@{key.tag[32]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[33]}"
+                    android:tag="@{key.tag[33]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[34]}"
+                    android:tag="@{key.tag[34]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[35]}"
+                    android:tag="@{key.tag[35]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[36]}"
+                    android:tag="@{key.tag[36]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[37]}"
+                    android:tag="@{key.tag[37]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[38]}"
+                    android:tag="@{key.tag[38]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[39]}"
+                    android:tag="@{key.tag[39]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="4"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[40]}"
+                    android:tag="@{key.tag[40]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[41]}"
+                    android:tag="@{key.tag[41]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[42]}"
+                    android:tag="@{key.tag[42]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[43]}"
+                    android:tag="@{key.tag[43]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[44]}"
+                    android:tag="@{key.tag[44]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[45]}"
+                    android:tag="@{key.tag[45]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[46]}"
+                    android:tag="@{key.tag[46]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[47]}"
+                    android:tag="@{key.tag[47]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[48]}"
+                    android:tag="@{key.tag[48]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[49]}"
+                    android:tag="@{key.tag[49]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="5"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[50]}"
+                    android:tag="@{key.tag[50]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[51]}"
+                    android:tag="@{key.tag[51]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[52]}"
+                    android:tag="@{key.tag[52]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[53]}"
+                    android:tag="@{key.tag[53]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[54]}"
+                    android:tag="@{key.tag[54]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[55]}"
+                    android:tag="@{key.tag[55]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[56]}"
+                    android:tag="@{key.tag[56]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[57]}"
+                    android:tag="@{key.tag[57]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[58]}"
+                    android:tag="@{key.tag[58]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[59]}"
+                    android:tag="@{key.tag[59]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="6"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[60]}"
+                    android:tag="@{key.tag[60]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[61]}"
+                    android:tag="@{key.tag[61]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[62]}"
+                    android:tag="@{key.tag[62]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[63]}"
+                    android:tag="@{key.tag[63]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[64]}"
+                    android:tag="@{key.tag[64]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[65]}"
+                    android:tag="@{key.tag[65]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[66]}"
+                    android:tag="@{key.tag[66]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[67]}"
+                    android:tag="@{key.tag[67]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[68]}"
+                    android:tag="@{key.tag[68]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[69]}"
+                    android:tag="@{key.tag[69]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="7"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[70]}"
+                    android:tag="@{key.tag[70]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[71]}"
+                    android:tag="@{key.tag[71]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[72]}"
+                    android:tag="@{key.tag[72]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[73]}"
+                    android:tag="@{key.tag[73]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[74]}"
+                    android:tag="@{key.tag[74]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[75]}"
+                    android:tag="@{key.tag[75]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[76]}"
+                    android:tag="@{key.tag[76]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[77]}"
+                    android:tag="@{key.tag[77]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[78]}"
+                    android:tag="@{key.tag[78]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[79]}"
+                    android:tag="@{key.tag[79]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="8"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[80]}"
+                    android:tag="@{key.tag[80]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[81]}"
+                    android:tag="@{key.tag[81]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[82]}"
+                    android:tag="@{key.tag[82]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[83]}"
+                    android:tag="@{key.tag[83]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[84]}"
+                    android:tag="@{key.tag[84]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[85]}"
+                    android:tag="@{key.tag[85]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[86]}"
+                    android:tag="@{key.tag[86]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[87]}"
+                    android:tag="@{key.tag[87]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[88]}"
+                    android:tag="@{key.tag[88]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[89]}"
+                    android:tag="@{key.tag[89]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_header"
+                    android:padding="5dp"
+                    android:text="9"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_header" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[90]}"
+                    android:tag="@{key.tag[90]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[91]}"
+                    android:tag="@{key.tag[91]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[92]}"
+                    android:tag="@{key.tag[92]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[93]}"
+                    android:tag="@{key.tag[93]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[94]}"
+                    android:tag="@{key.tag[94]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[95]}"
+                    android:tag="@{key.tag[95]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[96]}"
+                    android:tag="@{key.tag[96]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[97]}"
+                    android:tag="@{key.tag[97]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[98]}"
+                    android:tag="@{key.tag[98]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/cell_shape_body"
+                    android:padding="5dp"
+                    android:text="@{key.keyMap[99]}"
+                    android:tag="@{key.tag[99]}"
+                    android:textAlignment="center"
+                    android:textAppearance="@style/cell_text_body" />
+            </TableRow>
+        </TableLayout>
+    </LinearLayout>
+</layout>

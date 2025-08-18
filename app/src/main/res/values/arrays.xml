@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="activity_list_default" translatable="false">
+        <item>com.example.test.SwipeCardActivity</item>
+        <item>com.example.test.PrintDevActivity</item>
+        <item>com.example.test.PinPadActivity</item>
+        <item>com.example.test.SerialportActivity</item>
+        <item>com.example.test.SerialportVirtualActivity</item>
+        <item>com.example.test.PsamActivity</item>
+        <item>com.example.test.CPUCardActivity</item>
+        <item>com.example.test.ICCardActivity</item>
+        <item>com.example.test.RFCardActivity</item>
+        <item>com.example.test.SystemActivity</item>
+        <item>com.example.test.ShellCmdActivity</item>
+        <item>com.example.test.QrCodeScannerActivity</item>
+        <item>com.example.test.LedActivity</item>
+        <item>com.example.test.BuzzerActivity</item>
+        <item>com.example.test.PrintAgingActivity</item>
+        <item>com.example.test.ExpandActivity</item>
+        <item>com.example.test.PmActivity</item>
+        <item>com.example.test.FingerprintActivity</item>
+        <item>com.example.test.TMSParameterActivity</item>
+        <item>com.example.test.KeyMapActivity</item>
+        <item>com.example.test.DecoderAcrivity</item>
+        <item>com.example.test.SmallScreenActivity</item>
+        <item>com.example.test.MqttActivity</item>
+    </string-array>
+
+    <string-array name="activity_list_default_title" translatable="false">
+        <item>@string/magcard</item>
+        <item>@string/print</item>
+        <item>@string/pin_pad</item>
+        <item>@string/serial_port</item>
+        <item>@string/serial_v_port</item>
+        <item>@string/psam_device</item>
+        <item>@string/cpu_card</item>
+        <item>@string/ic_card</item>
+        <item>@string/rf_card</item>
+        <item>@string/system_interface</item>
+        <item>@string/shellcmd</item>
+        <item>@string/scan</item>
+        <item>@string/led</item>
+        <item>@string/main_buzzer</item>
+        <item>@string/print_age_title</item>
+        <item>@string/expand_interface</item>
+        <item>@string/pm</item>
+        <item>@string/fingerprint</item>
+        <item>@string/tms_parameter</item>
+        <item>@string/key_map</item>
+        <item>@string/main_decoder</item>
+        <item>@string/tittle_small_screen</item>
+        <item>@string/title_mqtt</item>
+    </string-array>
+
+    <string-array name="activity_list_no_printer" translatable="false">
+        <item>com.example.test.SwipeCardActivity</item>
+        <item>com.example.test.PinPadActivity</item>
+        <item>com.example.test.SerialportActivity</item>
+        <item>com.example.test.SerialportVirtualActivity</item>
+        <item>com.example.test.PsamActivity</item>
+        <item>com.example.test.CPUCardActivity</item>
+        <item>com.example.test.ICCardActivity</item>
+        <item>com.example.test.RFCardActivity</item>
+        <item>com.example.test.SystemActivity</item>
+        <item>com.example.test.ShellCmdActivity</item>
+        <item>com.example.test.QrCodeScannerActivity</item>
+        <item>com.example.test.LedActivity</item>
+        <item>com.example.test.BuzzerActivity</item>
+        <item>com.example.test.ExpandActivity</item>
+        <item>com.example.test.PmActivity</item>
+        <item>com.example.test.FingerprintActivity</item>
+        <item>com.example.test.TMSParameterActivity</item>
+        <item>com.example.test.KeyMapActivity</item>
+        <item>com.example.test.DecoderAcrivity</item>
+        <item>com.example.test.SmallScreenActivity</item>
+        <item>com.example.test.MqttActivity</item>
+    </string-array>
+
+    <string-array name="activity_list_no_printer_title" translatable="false">
+        <item>@string/magcard</item>
+        <item>@string/pin_pad</item>
+        <item>@string/serial_port</item>
+        <item>@string/serial_v_port</item>
+        <item>@string/psam_device</item>
+        <item>@string/cpu_card</item>
+        <item>@string/ic_card</item>
+        <item>@string/rf_card</item>
+        <item>@string/system_interface</item>
+        <item>@string/shellcmd</item>
+        <item>@string/scan</item>
+        <item>@string/led</item>
+        <item>@string/main_buzzer</item>
+        <item>@string/expand_interface</item>
+        <item>@string/pm</item>
+        <item>@string/fingerprint</item>
+        <item>@string/tms_parameter</item>
+        <item>@string/key_map</item>
+        <item>@string/main_decoder</item>
+        <item>@string/tittle_small_screen</item>
+        <item>@string/title_mqtt</item>
+    </string-array>
+
+    <string-array name="activity_list_no_sp_default" translatable="false">
+        <item>com.example.test.PrintDevActivity</item>
+        <item>com.example.test.SerialportVirtualActivity</item>
+        <item>com.example.test.PsamActivity</item>
+        <item>com.example.test.RFCardActivity</item>
+        <item>com.example.test.SystemActivity</item>
+        <item>com.example.test.ShellCmdActivity</item>
+        <item>com.example.test.QrCodeScannerActivity</item>
+        <item>com.example.test.LedActivity</item>
+        <item>com.example.test.BuzzerActivity</item>
+        <item>com.example.test.PrintAgingActivity</item>
+        <item>com.example.test.PmActivity</item>
+        <item>com.example.test.TMSParameterActivity</item>
+        <item>com.example.test.DecoderAcrivity</item>
+    </string-array>
+
+    <string-array name="activity_list_no_sp_title" translatable="false">
+        <item>@string/print</item>
+        <item>@string/serial_v_port</item>
+        <item>@string/psam_device</item>
+        <item>@string/rf_card</item>
+        <item>@string/system_interface</item>
+        <item>@string/shellcmd</item>
+        <item>@string/scan</item>
+        <item>@string/led</item>
+        <item>@string/main_buzzer</item>
+        <item>@string/print_age_title</item>
+        <item>@string/pm</item>
+        <item>@string/tms_parameter</item>
+        <item>@string/main_decoder</item>
+    </string-array>
+
+    <string-array name="activity_list_Z1018_no_sp_default" translatable="false">
+        <item>com.example.test.PrintDevActivity</item>
+        <item>com.example.test.RFCardActivity</item>
+        <item>com.example.test.SerialportVirtualActivity</item>
+        <item>com.example.test.SystemActivity</item>
+        <item>com.example.test.ShellCmdActivity</item>
+        <item>com.example.test.QrCodeScannerActivity</item>
+        <item>com.example.test.BuzzerActivity</item>
+        <item>com.example.test.PrintAgingActivity</item>
+        <item>com.example.test.PmActivity</item>
+        <item>com.example.test.Z1018InterfaceActivity</item>
+    </string-array>
+
+    <string-array name="activity_list_Z1018_no_sp_title" translatable="false">
+        <item>@string/print</item>
+        <item>@string/rf_card</item>
+        <item>@string/serial_v_port</item>
+        <item>@string/system_interface</item>
+        <item>@string/shellcmd</item>
+        <item>@string/scan</item>
+        <item>@string/main_buzzer</item>
+        <item>@string/print_age_title</item>
+        <item>@string/pm</item>
+        <item>@string/Z1018Interface</item>
+    </string-array>
+
+</resources>

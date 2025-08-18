@@ -1,0 +1,99 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              xmlns:tools="http://schemas.android.com/tools"
+              android:layout_width="match_parent"
+              android:layout_height="fill_parent"
+              android:background="#FFFFFF"
+              android:orientation="horizontal">
+
+    <include layout="@layout/left_scroll"/>
+
+    <LinearLayout
+        android:id="@+id/main_linearlayout"
+        android:layout_width="0dip"
+        android:layout_height="fill_parent"
+        android:layout_weight="3"
+        android:orientation="vertical">
+
+        <ScrollView
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+
+            <LinearLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="open"
+                    android:text="@string/open"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="initAt88"
+                    android:text="@string/init_atcard"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="verifyPwdAt88"
+                    android:text="@string/at_verify_pwd"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="writeDataAt88"
+                    android:text="@string/at_write_data"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="readDataAt88"
+                    android:text="@string/at_read_data"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="resetCard"
+                    android:text="@string/cpu_reset_card"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="verifyPwd"
+                    android:text="@string/cpu_verify_pwd"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="writeData"
+                    android:text="@string/cpu_write_data"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="readData"
+                    android:text="@string/cpu_read_data"/>
+
+                <Button
+                    style="@style/leftbut"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="close"
+                    android:text="@string/close"/>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+</LinearLayout>

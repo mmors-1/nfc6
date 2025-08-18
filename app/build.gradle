@@ -1,0 +1,151 @@
+apply plugin: 'com.android.application'
+
+android {
+    compileSdkVersion 28
+    buildToolsVersion '28.0.3'
+
+
+    defaultConfig {
+        applicationId "com.topwise.cloudpostest"
+        minSdkVersion 22
+        //noinspection ExpiredTargetSdkVersion
+        targetSdkVersion 28
+        def cmd = 'git rev-list --count HEAD'
+
+        versionCode 100
+        versionName "1.0.0"
+
+//        versionCode cmd.execute().text.trim().toInteger()
+//        versionName BUILD_VERSION
+        javaCompileOptions {
+            annotationProcessorOptions {
+                includeCompileClasspath = true
+            }
+        }
+    }
+
+    signingConfigs {
+        release {
+            storeFile file("topwise.jks")
+            storePassword '123456'
+            keyAlias 'topwise'
+            keyPassword '123456'
+
+            v1SigningEnabled true
+            v2SigningEnabled false  // 目前不支持V2签名
+        }
+
+        debug {
+            storeFile file("topwise.jks")
+            storePassword '123456'
+            keyAlias 'topwise'
+            keyPassword '123456'
+
+            v1SigningEnabled true
+            v2SigningEnabled false  // 目前不支持V2签名
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.release //
+            //对齐
+            zipAlignEnabled true
+            //混淆开关
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-project.txt'
+        }
+        debug {
+            signingConfig signingConfigs.debug //
+            zipAlignEnabled false
+            minifyEnabled false
+            versionNameSuffix "-beta"
+        }
+
+
+        applicationVariants.all { variant ->
+            variant.outputs.all { output ->
+                def outputFile = output.outputFile
+                def fileName
+                if (outputFile != null && outputFile.name.endsWith('.apk')) {
+                    if (variant.buildType.name.equals('release')) {//如果是release包
+                        fileName = "TopUSDKTestDemo_V${defaultConfig.versionName}.apk"
+                    } else if (variant.buildType.name.equals('debug')) {//如果是debug包
+                        fileName = "TopUSDKTestDemo_V${defaultConfig.versionName}_.apk"
+                    }
+                    outputFileName = fileName
+                }
+            }
+        }
+
+
+    }
+
+    packagingOptions {
+        exclude 'META-INF/NOTICE.md'
+        exclude 'META-INF/LICENSE.md'
+    }
+
+    productFlavors {
+        //生产环境
+        //productEnv {}
+        //调试环境
+        //debugEnv{}
+    }
+
+    dataBinding {
+        enabled = true
+    }
+    lintOptions {
+        abortOnError false
+    }
+}
+
+task copyTaskWithPatterns(type: Copy) {
+    def versionName = android.defaultConfig.versionName
+    from "${buildDir}/outputs/apk/"
+    into RELEASE_DIR + PRODUCT_NAME + "/" + versionName
+
+    // 不拷贝未签名的文件.
+    exclude { details ->
+        details.file.name.contains('-unaligned') ||
+                details.file.name.contains('-unsigned') ||
+                !details.file.name.contains(versionName)
+    }
+    include "**/*.apk"
+}
+
+task renameOut(type: Copy) {
+    def versionName = android.defaultConfig.versionName
+    from RELEASE_DIR + versionName
+    into RELEASE_DIR + versionName
+    rename { String fileName ->
+        if (fileName.contains(PROJECT_NAME)) {
+            fileName.replace(PROJECT_NAME, PRODUCT_NAME)
+        }
+    }
+}
+task makePretty(type: Delete) {
+    def versionName = android.defaultConfig.versionName
+    FileTree tree = fileTree(dir: RELEASE_DIR + versionName)
+
+    tree.each { File file ->
+        if (!file.name.contains(PRODUCT_NAME)) {
+            delete(file)
+        }
+    }
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation 'com.github.mhiew:android-pdf-viewer:3.2.0-beta.1'
+    implementation 'com.google.android.gms:play-services-location:20.0.0'
+
+    // If you're using Java
+    implementation "jakarta.xml.bind:jakarta.xml.bind-api:2.3.2"
+    implementation "org.glassfish.jaxb:jaxb-runtime:2.3.2"
+
+}
+def releaseTime() {
+    return new Date().format("yyyyMMddHH", TimeZone.getTimeZone("GMT+08"))
+}
