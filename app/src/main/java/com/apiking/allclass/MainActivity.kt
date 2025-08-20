@@ -17,8 +17,8 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
-import com.apiking.allclass.zkusbManager.PermissionUtils
-import com.apiking.allclass.zkusbManager.ZKUSBManager
+//import com.apiking.allclass.zkusbManager.PermissionUtils
+//import com.apiking.allclass.zkusbManager.ZKUSBManager
 import org.json.JSONObject
 import android.app.PendingIntent
 import android.content.Intent
@@ -56,7 +56,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var allClasses: AllClasses
     private lateinit var allClassesJava: AllClassesJava
     private val REQUEST_PERMISSION_CODE = 9
-    private var zkusbManager: ZKUSBManager? = null
+    //private var zkusbManager: ZKUSBManager? = null
     private var nfcAdapter: NfcAdapter? = null
     private var pendingIntent: PendingIntent? = null
     private var topwiseInitialized = false
@@ -627,6 +627,7 @@ class MainActivity : AppCompatActivity() {
             Manifest.permission.READ_EXTERNAL_STORAGE,
             Manifest.permission.WRITE_EXTERNAL_STORAGE
         )
+        /*
         val deniedStoragePermissions = PermissionUtils.checkPermissions(this, storagePermissions)
         if (deniedStoragePermissions.isEmpty()) {
             Log.i("TAG", "[checkAndRequestPermissions]: all storage permissions granted")
@@ -634,6 +635,7 @@ class MainActivity : AppCompatActivity() {
             val deniedStoragePermissionsArray = deniedStoragePermissions.toTypedArray()
             PermissionUtils.requestPermission(this, deniedStoragePermissionsArray, REQUEST_PERMISSION_CODE)
         }
+        */
     }
 
     private fun handleMessage(action: String, payload: JSONObject) {
