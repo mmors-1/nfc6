@@ -70,6 +70,7 @@ class AllClasses(private val context: Context
     // ============================================
     // ** NEW FOR MINI SCREEN **
     // ============================================
+    /*
     private val serviceConnection = object : ServiceConnection {
         override fun onServiceConnected(name: ComponentName?, service: IBinder?) {
             smallScreenService = ISmallScreenService.Stub.asInterface(service)
@@ -83,6 +84,7 @@ class AllClasses(private val context: Context
             logi("Small screen service disconnected")
         }
     }
+    */
 
     /**
      * Checks if the device supports the small screen feature
@@ -138,11 +140,13 @@ class AllClasses(private val context: Context
 //                logi("printerName : $printerName && base64: $base64")
                 printDocumentBluetooth(printerName = printerName, base64 = base64)
             }
+            /*
             "payvisa" ->{
                 val amount = payload.getString("amount")
                 logi("monto obtenido $amount")
                 payVisa(amount = amount)
             }
+            */
             "toast" ->{
                 val text = payload.getString("text")
                 logi("Toast desde JS: $text")
@@ -179,11 +183,13 @@ class AllClasses(private val context: Context
         }
     }
 
+    /*
     fun payVisa(amount: String) {
         val intent = Intent(context, PosScreen::class.java)
         intent.putExtra("amount", amount) // Enviar la variable 'amount'
         context.startActivity(intent)
     }
+    */
     fun printerPDFBitmap(printerName : String, url : String){
         CoroutineScope(Dispatchers.IO).launch {
             try {
@@ -749,6 +755,7 @@ class AllClasses(private val context: Context
         width: Int = 0,
         height: Int = 0
     ): Boolean {
+        /*
         if (!supportsSmallScreen) {
             logi("Device does not support small screen, skipping QR display")
             return false
@@ -797,6 +804,8 @@ class AllClasses(private val context: Context
             logerror("Error displaying QR code: ${e.message}")
             false
         }
+        */
+        return false
     }
     
     // ============================================
@@ -807,6 +816,7 @@ class AllClasses(private val context: Context
         textSize: SmallScreenTextSize = SmallScreenTextSize.TEXT_SIZE_NORMAL,
         displayMode: SmallScreenDisplayMode = SmallScreenDisplayMode.TEXT_DISPLAY_MODE_UP_CENTER
     ): Boolean {
+        /*
         if (!supportsSmallScreen) {
             logi("Device does not support small screen, skipping text display")
             return false
@@ -830,12 +840,15 @@ class AllClasses(private val context: Context
             logerror("Error displaying text on mini screen: ${e.message}")
             false
         }
+        */
+        return false
     }
     
     // ============================================
     // ** NEW FOR MINI SCREEN **
     // ============================================
     fun clearMiniScreen(): Boolean {
+        /*
         if (!supportsSmallScreen) {
             // No need to clear if not supported
             return true
@@ -854,12 +867,15 @@ class AllClasses(private val context: Context
             logerror("Error clearing mini screen: ${e.message}")
             false
         }
+        */
+        return false
     }
     
     // ============================================
     // ** NEW FOR MINI SCREEN **
     // ============================================
     fun bindSmallScreenService() {
+        /*
         // First check if the device supports small screen
         supportsSmallScreen = checkSmallScreenSupport()
         if (!supportsSmallScreen) {
@@ -878,12 +894,14 @@ class AllClasses(private val context: Context
             supportsSmallScreen = false
             logerror("Error binding small screen service: ${e.message}")
         }
+        */
     }
     
     // ============================================
     // ** NEW FOR MINI SCREEN **
     // ============================================
     fun unbindSmallScreenService() {
+        /*
         if (supportsSmallScreen && isBound) {
             try {
                 context.unbindService(serviceConnection)
@@ -893,6 +911,7 @@ class AllClasses(private val context: Context
                 isBound = false
             }
         }
+        */
     }
 
     private fun showToast(message: String) {
